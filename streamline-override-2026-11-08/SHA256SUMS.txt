@@ -1,2 +1,3 @@
-742a3acd01ec129dec908f16f257e064b1946783aeed2ef364399426f8f4be32  RTX-Encore-2.1.0-streamline-override.zip
-d927f708e231d9d8806d5157d36b816e6ae8536deb177e13e243a579a23b6aaa  dxgi.dll (inside ZIP)
+1cfc65b90de813032c5eadad1276107c0502cae23e774a3eba34e14bf03e710c  RTX-Encore-2.1.0-kcd-hol-test.zip
+6d70fafc7ca9eef8ee8b1b64c819725b6906747ef290c6c77530b7dc98491e14  dxgi.dll (inside ZIP)
+0861de0c592fe87b5c68fd5c63a8fc078be7048bc5eb4b4fda06a442060c1cc9  version.dll (inside ZIP)

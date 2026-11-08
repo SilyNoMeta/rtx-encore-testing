@@ -1,12 +1,18 @@
-RTX Encore 2.1.0+kcd-d3d11-menu (Streamline override test)
+RTX Encore 2.1.0+ota-override (Kingdom Come: Deliverance and High on Life test)
 Local Release x64 build; no CI run.
-Source revision: ec08bf14 (branch fix/native-dlssg-ota-override-copies)
+Source revision: rtx-encore-private main 3ff1a376 (same tree as f45e294d)
 Base: v2.1.0 (bc7bc5e4)
-The version suffix comes from the reused local build directory; the compiled sources match ec08bf14.
+Contains: Streamline override copies admitted (ec08bf14, fcc830dc) and the DLSS-G Direct3D 11
+bridge limited to the application's swap chains (f45e294d).
+The version suffix comes from the local build directory; the compiled sources match 3ff1a376.
 Toolchain: Visual Studio 18 2026, MSVC 19.51.36260.
-Validation: build succeeded; streamline_ota_plugin and streamline_architecture tests passed; native DLSS-G probes build.
+Validation: build succeeded; 8 local automated tests passed (bridge callers, Streamline override
+copies, Streamline architecture, menu D3D11 and factory, D3D11 frame generation transport).
+Owner check in Kingdom Come: Deliverance with KCD_DLSS.asi: DLSS-G 2x, no crash.
 ZIP integrity and exact DLL bytes verified.
-dxgi.dll: 42566144 bytes
-dxgi.dll SHA-256: d927f708e231d9d8806d5157d36b816e6ae8536deb177e13e243a579a23b6aaa
-No in-game validation of this build; this is not a confirmed fix.
+dxgi.dll: 42567168 bytes
+dxgi.dll SHA-256: 6d70fafc7ca9eef8ee8b1b64c819725b6906747ef290c6c77530b7dc98491e14
+version.dll: 42567168 bytes
+version.dll SHA-256: 0861de0c592fe87b5c68fd5c63a8fc078be7048bc5eb4b4fda06a442060c1cc9
+Not yet confirmed by the reporter; this is a test build, not a release.
 No source, PDB, private logs, driver files or settings included.
