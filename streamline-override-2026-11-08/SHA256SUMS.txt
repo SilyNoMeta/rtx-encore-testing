@@ -1,0 +1,2 @@
+742a3acd01ec129dec908f16f257e064b1946783aeed2ef364399426f8f4be32  RTX-Encore-2.1.0-streamline-override.zip
+d927f708e231d9d8806d5157d36b816e6ae8536deb177e13e243a579a23b6aaa  dxgi.dll (inside ZIP)

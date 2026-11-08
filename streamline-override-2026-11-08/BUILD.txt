@@ -1,0 +1,12 @@
+RTX Encore 2.1.0+kcd-d3d11-menu (Streamline override test)
+Local Release x64 build; no CI run.
+Source revision: ec08bf14 (branch fix/native-dlssg-ota-override-copies)
+Base: v2.1.0 (bc7bc5e4)
+The version suffix comes from the reused local build directory; the compiled sources match ec08bf14.
+Toolchain: Visual Studio 18 2026, MSVC 19.51.36260.
+Validation: build succeeded; streamline_ota_plugin and streamline_architecture tests passed; native DLSS-G probes build.
+ZIP integrity and exact DLL bytes verified.
+dxgi.dll: 42566144 bytes
+dxgi.dll SHA-256: d927f708e231d9d8806d5157d36b816e6ae8536deb177e13e243a579a23b6aaa
+No in-game validation of this build; this is not a confirmed fix.
+No source, PDB, private logs, driver files or settings included.
