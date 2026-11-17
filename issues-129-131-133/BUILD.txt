@@ -1,0 +1,6 @@
+Version: 2.4.2+issue129-kcd2
+Source revision: cdef3db612c9638ded7bee2dd4e73a038def8bd0
+Built from identical source tree: 38f6c420738401aca244acab381270791ae2f477
+Validation: 12 local CPU/WARP tests passed. KCD2 memory change locally tested with preset B. RDR2 Vulkan and Townfall game confirmation pending.
+DLL bytes: 46925312
+DLL SHA256: 095ad23a809c242b14c9b6c4ffaa0170f786b7185ff625322ba82576429416fb
