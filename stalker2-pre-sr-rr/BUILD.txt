@@ -1,0 +1,14 @@
+RTX Encore 2.6.0+pre-sr-rr
+S.T.A.L.K.E.R. 2 - DirectX 12 Pre-SR and Ray Reconstruction test
+Local Release x64 build; no CI run.
+Source revision: c37fa0b8cf3dc7308cbd7118473c04a85babe6d3
+Base: a6256647 (RTX Encore 2.6.0)
+Universal and exact version Release targets built; 13 targeted CPU/WARP tests passed; read-only Astra review approved.
+Both DLLs are AMD64 PE binaries. Embedded version, ZIP CRC and exact archived bytes verified.
+rtx-encore.dll: 56473088 bytes
+rtx-encore.dll SHA-256: 2b31d85f62c0f6d09c7e5631d8c52bed4a724d2fa8a64c4214bff80f9bc9e263
+version.dll: 56231936 bytes
+version.dll SHA-256: 69ac8048b5fdd728ed3d330250134cd97ee78478b2dcb489ef5aec3b7ebb384e
+rtx-encore-2.6.0-pre-sr-rr.zip: 71625986 bytes
+rtx-encore-2.6.0-pre-sr-rr.zip SHA-256: c955306c91a6c30533984600380d78dcbfb27c8e95ab738081bd9ed898a399ab
+No in-game validation of this candidate.

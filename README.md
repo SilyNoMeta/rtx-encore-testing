@@ -16,6 +16,7 @@ releases at [SilyNoMeta/rtx-encore](https://github.com/SilyNoMeta/rtx-encore/rel
 | [`issue-88`](issue-88) | [The Witcher 3 shadows flickering after fast travel](https://github.com/SilyNoMeta/rtx-encore/issues/88) | `1.4.3+issue88-nr-submission-142` (NR comparison build) |
 | [`issue-94`](issue-94) | [Microsoft Flight Simulator 2024: the menu never opens](https://github.com/SilyNoMeta/rtx-encore/issues/94) | `1.5.2+issue94` (menu fix candidate, one launch with the menu) |
 | [`streamline-override-2026-11-08`](streamline-override-2026-11-08) | Frame generation in Kingdom Come: Deliverance with KCD_DLSS, and in High on Life with the NVIDIA App DLSS override | `2.1.0+ota-override` (`dxgi.dll` and `version.dll`, one launch with frame generation per game) |
+| [`stalker2-pre-sr-rr`](stalker2-pre-sr-rr) | S.T.A.L.K.E.R. 2 with Ray Reconstruction and Pre-SR Neural Rendering | `2.6.0+pre-sr-rr` (DirectX 12 comparison build) |
 
 ## Installing a test build
 
