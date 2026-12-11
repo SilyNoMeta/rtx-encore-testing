@@ -1,0 +1,11 @@
+RTX Encore 2.6.0+witcher3-lite-pre-sr-rr
+DLSS-G C Lite protection and Ray Reconstruction with Pre-SR.
+Local Release x64 build; no CI run.
+Source revision: 0d5a9400c65a85c55f5483063c1f4c611dd052d1
+Source branch: feat/witcher3-lite-pre-sr-rr.
+Validation: 10 targeted local CPU/WARP tests passed.
+In-game smoke test: The Witcher 3 DX12 on RTX 3070 Ti Laptop GPU. RR with DLSS Balanced, X2 frame generation, accepted protected SM86 Lite module and recorded Lite dispatch. NR began recording after command-list initialization.
+Game-specific output quality, performance and broader compatibility remain to be tested.
+rtx-encore.dll: 56519168 bytes; SHA-256 6c579d4f61138dcb96aa327c9894e46fc1bd61b826d984b6c70213fd2820f4a4
+rtx-encore-2.6.0-witcher3-lite-pre-sr-rr.zip: 35850994 bytes; SHA-256 f0fdc677c3cf0461437a552fe08713c3db941ab88d4e0281c5b203e8bd2724e4
+ZIP CRC, archived bytes, AMD64 PE identity and embedded version verified. DLL matches the in-game test binary.
